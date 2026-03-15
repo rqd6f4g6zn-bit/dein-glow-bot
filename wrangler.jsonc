@@ -17,5 +17,14 @@
   "ai": {
     "binding": "AI"
   },
+  "vars": {
+    "AI_PROVIDER": "local",
+    "LOCAL_LLM_URL": "http://127.0.0.1:11434",
+    "LOCAL_LLM_MODEL": "llama3.1:8b"
+  },
+  // Optional for persistent cross-channel memory in production:
+  // "kv_namespaces": [
+  //   { "binding": "MEMORY_STORE", "id": "YOUR_KV_NAMESPACE_ID" }
+  // ],
   "upload_source_maps": true
 }
